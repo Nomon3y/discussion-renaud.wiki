@@ -16,4 +16,5 @@ Noah : RENAUD DEPECHE
 phileascrei
 NOAH : explique leur comment on envoie un message
 greg : ca dit quoi l'equipe
+Noah: bien pour moi bg
 
