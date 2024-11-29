@@ -18,3 +18,5 @@ NOAH : explique leur comment on envoie un message
 greg : ca dit quoi l'equipe
 Noah: bien pour moi bg
 caca
+arretre decrire nimp
+c pas le zoo
