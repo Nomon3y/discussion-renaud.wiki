@@ -14,4 +14,5 @@ Noah : envoie le github de salome et philou
 Noah: tkt
 Noah : RENAUD DEPECHE
 phileascrei
+NOAH : explique leur comment on envoie un message
 
