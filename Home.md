@@ -7,4 +7,4 @@ bien bien
 
 Noah:Yo la team bien ou bien
 Gaspard: wsh les BG
-Noah: yo gaspard 
+Renaud : *bande de panique* ca va merci 
