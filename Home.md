@@ -9,4 +9,4 @@ Noah:Yo la team bien ou bien
 Gaspard: wsh les BG
 Renaud : *bande de panique* ca va merci 
 Noah:dose bg il peut voir sur nos ecran 
-Renaud: mb mb 
+Renaud: mb mb mais j'ai quand même le droit de mettre des bandages par panique
