@@ -16,6 +16,7 @@ Noah : RENAUD DEPECHE
 phileascrei
 NOAH : explique leur comment on envoie un message
 greg : ca dit quoi l'equipe
+https://deadshot.io/?party=yarxrz
 Noah: bien pour moi bg
 caca
 arretre decrire nimp
