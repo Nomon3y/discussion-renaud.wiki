@@ -60,3 +60,6 @@ algue = Algues(500,500)
 timer = 0
 timer += 1
 background = pygame.Surface((25*32, 25*32))
+
+
+merci nono
